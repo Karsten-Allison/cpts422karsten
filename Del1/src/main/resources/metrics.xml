@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<!DOCTYPE module PUBLIC
+    "-//Checkstyle//DTD Checkstyle Configuration 1.3//EN"
+    "https://checkstyle.org/dtds/configuration_1_3.dtd">
+<module name="Checker">
+    <module name="TreeWalker">
+        <module name="MyPackage.CommentCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.CommentLineCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.LoopCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.OperatorCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.OperandCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.ExpressionCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.HalsteadLengthCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.HalsteadVocabularyCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.HalsteadVolumeCheck">
+            <property name="severity" value="info"/>
+        </module>
+    </module>
+</module>
