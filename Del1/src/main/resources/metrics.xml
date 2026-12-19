@@ -31,5 +31,11 @@
         <module name="MyPackage.HalsteadVolumeCheck">
             <property name="severity" value="info"/>
         </module>
+        <module name="MyPackage.VariableDeclarationCountCheck">
+            <property name="severity" value="info"/>
+        </module>
+        <module name="MyPackage.CastCountCheck">
+            <property name="severity" value="info"/>
+        </module>
     </module>
 </module>
